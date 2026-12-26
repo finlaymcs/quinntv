@@ -15,6 +15,13 @@ A simple player for your own IPTV service, on **Google TV**, **Amazon Fire TV** 
 
 What's new is on the [Releases page](https://github.com/finlaymcs/quinntv/releases).
 
+## User guides
+
+Step-by-step guides with pictures, to read here or print:
+
+- [QuinnTV on your TV](guides/QuinnTV-on-your-TV.pdf) (Google TV and Fire TV)
+- [QuinnTV on your PC](guides/QuinnTV-on-your-PC.pdf) (Windows)
+
 ## Set it up on a TV
 
 You need a TV or stick with Android 7 or newer. Some newer Fire TV sticks run Amazon's *Vega OS* instead of Android, and QuinnTV won't install on those.
@@ -67,6 +74,7 @@ The first load can take a minute if your provider has a lot of channels and film
 ## Using it
 
 - **Watch TV:** open **TV Guide** and press OK on a channel. Press OK again for full screen, and Back to return.
+- **Choose a category (TV):** in the guide, press left to the channel’s name, then left again. What you’re watching carries on until you press OK on another channel.
 - **Catch-up (TV):** channels with a ↺ by their name have it. Press left to the channel's name, then OK. Your provider decides which channels have it.
 - **Record on a TV:** hold OK on what's on now, or press OK on something later. The TV has to stay on: it can't record in standby.
 - **Record on a PC:** press **Record** next to a programme. QuinnTV has to stay open.
