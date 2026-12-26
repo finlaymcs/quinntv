@@ -33,6 +33,8 @@ You need a TV or stick with Android 7 or newer. Some newer Fire TV sticks run Am
 7822660
 ```
 
+If you see a page counting down, wait a few seconds without pressing anything and the download starts.
+
 The code always gets the newest version. If it doesn’t work, type this address instead: `github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV.apk`
 
 **4. Install it.** When the download finishes, choose **Install**, then **Open**.
