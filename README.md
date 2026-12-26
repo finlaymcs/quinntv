@@ -10,7 +10,7 @@ A simple player for your own IPTV service, on **Google TV**, **Amazon Fire TV** 
 
 | Your device | Download |
 |---|---|
-| **Google TV, Android TV or Fire TV** | [QuinnTV.apk](https://github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV.apk) |
+| **Google TV, Android TV or Fire TV** | Downloader code **7822660**, or [QuinnTV.apk](https://github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV.apk) |
 | **Windows 10 or 11 PC** | [QuinnTV-Player-Setup.exe](https://github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV-Player-Setup.exe) |
 
 What's new is on the [Releases page](https://github.com/finlaymcs/quinntv/releases).
@@ -27,11 +27,13 @@ You need a TV or stick with Android 7 or newer. Some newer Fire TV sticks run Am
   If you can't see *Developer options*, go to Settings → My Fire TV → About and press OK on your device's name seven times.
 - **Google TV or Android TV:** Settings → Apps → Security & restrictions → Unknown sources → turn on **Downloader**.
 
-**3. Download QuinnTV.** Open Downloader and type this address exactly:
+**3. Download QuinnTV.** Open Downloader, type this code in the box and choose **Go**:
 
 ```
-github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV.apk
+7822660
 ```
+
+The code always gets the newest version. If it doesn’t work, type this address instead: `github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV.apk`
 
 **4. Install it.** When the download finishes, choose **Install**, then **Open**.
 
