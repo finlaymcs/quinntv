@@ -1,10 +1,15 @@
-<p align="center"><img src="logo.png" width="160" alt="QuinnTV logo"></p>
+<p align="center"><img src="logo.png" width="190" alt="QuinnTV logo"></p>
+<h1 align="center">QuinnTV Player</h1>
+<p align="center">A friendly player for your own IPTV service, on Google TV, Fire TV and Windows.<br>Named after Quinn the dog.</p>
+<p align="center">
+  <a href="https://github.com/finlaymcs/quinntv/releases/latest"><img src="https://img.shields.io/github/v/release/finlaymcs/quinntv?label=latest" alt="Latest version"></a>
+  <a href="https://github.com/finlaymcs/quinntv/releases"><img src="https://img.shields.io/github/downloads/finlaymcs/quinntv/total" alt="Downloads"></a>
+  <a href="https://github.com/finlaymcs/quinntv/stargazers"><img src="https://img.shields.io/github/stars/finlaymcs/quinntv" alt="Stars"></a>
+</p>
 
-# QuinnTV Player
+<p align="center"><img src="docs/screenshots/pc-home.png" width="860" alt="Home on the Windows app, with a film to carry on watching"></p>
 
-A simple player for your own IPTV service, on **Google TV**, **Amazon Fire TV** and **Windows**. Live TV with a guide, films and series, catch-up, recording, and picking up where you left off.
-
-> QuinnTV is only a player. **It doesn't come with any channels, films or series.** You need the sign-in details (called *Xtream Codes*: a server address, username and password) from a TV service you're entitled to use.
+> **QuinnTV is only a player. It doesn't come with any channels, films or series.** You need sign-in details (called *Xtream Codes*: a server address, username and password) from a TV service you're entitled to use.
 
 ## Download
 
@@ -13,7 +18,27 @@ A simple player for your own IPTV service, on **Google TV**, **Amazon Fire TV** 
 | **Google TV, Android TV or Fire TV** | Downloader code **7822660**, or [QuinnTV.apk](https://github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV.apk) |
 | **Windows 10 or 11 PC** | [QuinnTV-Player-Setup.exe](https://github.com/finlaymcs/quinntv/releases/latest/download/QuinnTV-Player-Setup.exe) |
 
-What's new is on the [Releases page](https://github.com/finlaymcs/quinntv/releases).
+[What's new](https://github.com/finlaymcs/quinntv/releases) · [Set up a TV](#set-it-up-on-a-tv) · [Set up a PC](#set-it-up-on-a-windows-pc) · [Get help](#if-something-isnt-working)
+
+## What it does
+
+- **TV guide** made for a remote, with the channel playing in the corner while you look around
+- **Films and series** that pick up where you left off, and go on to the next episode
+- **Catch-up**, on channels where your provider offers it
+- **Recording** of what's on now, or something later
+- **Search** across channels, films and series
+- **4K films**, Dolby and DTS sound, subtitles, and playback from 0.5x to 2x speed
+- **A watch queue, a sleep timer and Surprise me**, for when you can't decide
+- **Sync between devices** with a code, if you want it. Your IPTV sign-in is never sent
+
+## Screenshots
+
+| | |
+|---|---|
+| ![TV guide](docs/screenshots/tv-guide.png)<br>**TV guide** (TV) | ![Home](docs/screenshots/tv-home.png)<br>**Home** (TV) |
+| ![Movies](docs/screenshots/tv-movies.png)<br>**Movies** (TV) | ![Catch-up](docs/screenshots/tv-catchup.png)<br>**Catch-up** (TV) |
+
+<sub>The channels, programmes and films in these pictures are made up.</sub>
 
 ## User guides
 
@@ -94,6 +119,6 @@ The first load can take a minute if your provider has a lot of channels and film
 
 Still stuck? [Open an issue](https://github.com/finlaymcs/quinntv/issues) and say which device you have and what happened. Issues are public, so **never post your username, password, server address or sync code**.
 
----
+Ideas and bug reports are welcome in [Issues](https://github.com/finlaymcs/quinntv/issues). If you like QuinnTV, a ⭐ helps other people find it.
 
-QuinnTV is named after Quinn the dog. The Windows app includes [FFmpeg](https://ffmpeg.org), which has its own licence, included with the app.
+The Windows app includes [FFmpeg](https://ffmpeg.org), which has its own licence, included with the app.
